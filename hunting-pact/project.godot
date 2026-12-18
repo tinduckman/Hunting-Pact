@@ -19,6 +19,7 @@ config/icon="res://icon.svg"
 
 Settings="*uid://i46hbssjmldc"
 Terms="*uid://cr1805nqpk3xl"
+SceneLoader="*uid://cdj7ylt0eqyvn"
 
 [display]
 
@@ -26,6 +27,16 @@ window/size/viewport_width=1920
 window/size/viewport_height=1080
 window/stretch/mode="canvas_items"
 window/stretch/aspect="expand"
+
+[file_customization]
+
+folder_colors={
+"res://Assets/": "red",
+"res://Classes/": "yellow",
+"res://Resources/": "teal",
+"res://Scenes/": "purple",
+"res://Scripts/": "gray"
+}
 
 [physics]
 
