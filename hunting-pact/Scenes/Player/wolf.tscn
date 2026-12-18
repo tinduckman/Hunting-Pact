@@ -1,0 +1,3 @@
+[gd_scene format=3 uid="uid://dwy3mwf6yt32o"]
+
+[node name="Wolf" type="CharacterBody3D" unique_id=1416307255]
