@@ -1,0 +1,52 @@
+[gd_scene format=3 uid="uid://b6jr0xgcvcngt"]
+
+[ext_resource type="Script" uid="uid://b5boynhj0nppw" path="res://Scripts/Main_Menu.gd" id="1_7uq44"]
+
+[sub_resource type="LabelSettings" id="LabelSettings_6rsom"]
+font_size = 100
+
+[node name="MainMenu" type="Node3D" unique_id=1900597982]
+
+[node name="Control" type="Control" parent="." unique_id=207280617]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 1920.0
+offset_bottom = 1080.0
+script = ExtResource("1_7uq44")
+game_scene = &"uid://jg1mb4fc3b1s"
+settings_scene = &"uid://cr0akuhwvgsx2"
+
+[node name="CenterContainer" type="CenterContainer" parent="Control" unique_id=888848630]
+layout_mode = 0
+offset_right = 1920.0
+offset_bottom = 1080.0
+
+[node name="VSplitContainer" type="VSplitContainer" parent="Control/CenterContainer" unique_id=626722002]
+layout_mode = 2
+split_offsets = PackedInt32Array(0, 0, 0)
+
+[node name="Label" type="Label" parent="Control/CenterContainer/VSplitContainer" unique_id=291534085]
+layout_mode = 2
+text = "Hunting
+Pact"
+label_settings = SubResource("LabelSettings_6rsom")
+horizontal_alignment = 1
+
+[node name="Start" type="Button" parent="Control/CenterContainer/VSplitContainer" unique_id=595675908]
+layout_mode = 2
+theme_override_font_sizes/font_size = 32
+text = "Start"
+
+[node name="Settings" type="Button" parent="Control/CenterContainer/VSplitContainer" unique_id=1246479786]
+layout_mode = 2
+theme_override_font_sizes/font_size = 32
+text = "Settings"
+
+[node name="Quit" type="Button" parent="Control/CenterContainer/VSplitContainer" unique_id=1634648275]
+layout_mode = 2
+theme_override_font_sizes/font_size = 24
+text = "Quit :("
+
+[connection signal="pressed" from="Control/CenterContainer/VSplitContainer/Start" to="Control" method="_on_start_pressed"]
+[connection signal="pressed" from="Control/CenterContainer/VSplitContainer/Settings" to="Control" method="_on_settings_pressed"]
+[connection signal="pressed" from="Control/CenterContainer/VSplitContainer/Quit" to="Control" method="_on_quit_pressed"]
